@@ -1,4 +1,13 @@
 {
  "version": 1,
- "items": []
+ "items": [
+  {
+   "slug": "feed-test-draft",
+   "title": "【テスト】フィード取り込み確認",
+   "excerpt": "取り込みのテスト",
+   "category": "ai",
+   "status": "draft",
+   "image": "images/feed-test-draft.jpg"
+  }
+ ]
 }
