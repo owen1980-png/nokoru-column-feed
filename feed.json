@@ -8,6 +8,15 @@
    "category": "ai",
    "status": "draft",
    "image": "images/feed-test-draft.jpg"
+  },
+  {
+   "slug": "feed-test-future",
+   "title": "【テスト】予約の確認",
+   "excerpt": "予約のテスト",
+   "category": "ai",
+   "status": "future",
+   "date": "2026-12-25 09:00:00",
+   "image": "images/feed-test-future.jpg"
   }
  ]
 }
