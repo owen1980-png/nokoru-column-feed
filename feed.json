@@ -50,7 +50,17 @@
    "added": "2026-12-23 11:48",
    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DxWAaEpBFOJx9k65NfU6FgZ9cy/hf_20261223_024716_07e32db9-ffe0-4927-9c31-f8ecf5a82e9c.png",
    "date": "2026-12-23 18:00:00"
+  },
+  {
+   "slug": "ad-report-automation",
+   "title": "ChatGPT・Claudeで広告レポートを自動化する手順",
+   "excerpt": "毎週の広告レポートを、ChatGPTやClaudeを使って自動化する手順を整理しました。データを集める、AIに渡す型をつくる、読み解いて次の打ち手を決める、の3段階と、データの扱いで気をつけること、つまずきやすい点までまとめています。",
+   "category": "ai",
+   "status": "future",
+   "added": "2026-12-26 13:11",
+   "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DxWAaEpBFOJx9k65NfU6FgZ9cy/hf_20261226_040355_64fa6e22-49d3-475f-a405-327920fe6b8e.png",
+   "date": "2026-12-26 18:00:00"
   }
  ],
- "updated": "2026-12-23 11:48"
+ "updated": "2026-12-26 13:11"
 }
