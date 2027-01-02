@@ -100,7 +100,17 @@
    "added": "2026-12-30 17:55",
    "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DxWAaEpBFOJx9k65NfU6FgZ9cy/hf_20261230_085409_94f6de85-ab3b-4794-92f2-d56fed9b37d2.png",
    "date": "2026-12-31 09:00:00"
+  },
+  {
+   "slug": "genai-policy-template",
+   "title": "マーケ部門の生成AI利用ルール｜テンプレート付き",
+   "excerpt": "マーケ部門で生成AIを安全に使うための社内ルールの作り方を、決める範囲、入力してよい情報、出力物の確認、ツールの設定、定着の運用に分けて整理しました。そのまま使えるルールのひな形付きです。",
+   "category": "ai",
+   "status": "future",
+   "added": "2027-01-02 10:14",
+   "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DxWAaEpBFOJx9k65NfU6FgZ9cy/hf_20270102_011334_519f9086-d0de-4411-b51e-2d561d11b91b.png",
+   "date": "2027-01-02 12:00:00"
   }
  ],
- "updated": "2026-12-30 17:55"
+ "updated": "2027-01-02 10:14"
 }
